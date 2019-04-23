@@ -2,7 +2,7 @@ Welcome to the ABAPObjects wiki!
 
 * ABAP programmers starting  to use CDS views functionality
 
-* Application consultants (e.i. in case of customer CDS views enhancements should be done or some standard CDS view results don’t seem to be correct)
+* Application enhacements (e.i. in case of customer CDS views enhancements should be done or some standard CDS view results don’t seem to be correct)
 
 * You could find a package **SABAPDEMOS** in HANA Studio ABAP perspective in case of S/4HANA system (or in SE80 t-code). There are a lot of useful things there.
 
