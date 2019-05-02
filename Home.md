@@ -20,3 +20,13 @@ In Core Data Services group you could find examples of:
 https://developers.sap.com/tutorials/abap-create-basic-app.html
 https://developers.sap.com/tutorials/abap-dev-adt-use-cds-view.html
 https://developers.sap.com/tutorials/abap-dev-adt-create-cds-view.html
+
+
+
+Data Migration:
+LSMW
+https://github.com/iyerkk/ABAPObjects/commit/9ebadeca7b092ee3459a235a21d601c6bf8d0018
+https://github.com/iyerkk/ABAPObjects/blob/master/LSMW_DE1_DAI_PM_0420.TXT
+
+
+
